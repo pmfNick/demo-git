@@ -15,6 +15,7 @@ public class SpringBootStartApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(SpringBootStartApplication.class, args);
+        System.out.println("WhatEver");
     }
 
 
